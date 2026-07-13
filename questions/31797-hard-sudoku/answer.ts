@@ -1,3 +1,7 @@
-// Solve here. Export(s) are consumed by tests.ts.
+/* ===== hard-sudoku =====
+
+Write a type that verifies [Sudoku](https://en.wikipedia.org/wiki/Sudoku) game is solved. This is based off a [challenge](https://typehero.dev/challenge/sudoku) from Advent of Typescript 2023 by TypeHero (Day 22). So kudos for them for thinking up such a neat challenge!
+*/
+
 export type Digits = 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9
 export type SudokuSolved = any

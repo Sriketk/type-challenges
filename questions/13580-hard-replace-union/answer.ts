@@ -1,2 +1,6 @@
-// Solve here. Export(s) are consumed by tests.ts.
+/* ===== hard-replace-union =====
+
+Given an `union of types` and `array of type pairs` to replace (`[[string, number], [Date, null]]`), return a new union replaced with the `type pairs`.
+*/
+
 export type UnionReplace<T, U extends [any, any][]> = any

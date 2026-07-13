@@ -1,2 +1,6 @@
-// Solve here. Export(s) are consumed by tests.ts.
+/* ===== medium-findall =====
+
+Given a pattern string P and a text string T, implement the type `FindAll<T, P>` that returns an Array that contains all indices (0-indexed) from T where P matches.
+*/
+
 export type FindAll<T extends string, P extends string> = any

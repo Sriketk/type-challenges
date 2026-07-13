@@ -1,2 +1,6 @@
-// Solve here. Export(s) are consumed by tests.ts.
+/* ===== medium-filter =====
+
+Implement the type `Filter<T, Predicate>`. Here `T` is an array, and `Predicate` is a primitive type or a union of primitive types. The result should be an array that contains only those elements whose types are included in `Predicate`.
+*/
+
 export type Filter<T extends any[], P> = []

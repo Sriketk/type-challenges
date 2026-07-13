@@ -1,2 +1,17 @@
-// Solve here. Export(s) are consumed by tests.ts.
+/* ===== medium-remove-index-signature =====
+
+Implement `RemoveIndexSignature<T>` , exclude the index signature from object types.
+
+For example:
+
+```ts
+type Foo = {
+  [key: string]: any
+  foo(): void
+}
+
+type A = RemoveIndexSignature<Foo> // expected { foo(): void }
+```
+*/
+
 export type RemoveIndexSignature<T> = any

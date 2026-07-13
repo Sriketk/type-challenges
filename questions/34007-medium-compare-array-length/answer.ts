@@ -1,2 +1,10 @@
-// Solve here. Export(s) are consumed by tests.ts.
+/* ===== medium-compare-array-length =====
+
+Implement `CompareArrayLength` to compare two array length(T & U). 
+
+If length of T array is greater than U, return 1;
+If length of U array is greater than T, return -1;
+If length of T array is equal to U, return 0.
+*/
+
 export type CompareArrayLength<T extends any[], U extends any[]> = any

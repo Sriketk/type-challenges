@@ -1,2 +1,6 @@
-// Solve here. Export(s) are consumed by tests.ts.
+/* ===== medium-replace-first =====
+
+Implement the type ReplaceFirst<T, S, R> which will replace the first occurrence of S in a tuple T with R. If no such S exists in T, the result should be T.
+*/
+
 export type ReplaceFirst<T extends readonly unknown[], S, R> = any

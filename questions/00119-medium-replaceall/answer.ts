@@ -1,2 +1,12 @@
-// Solve here. Export(s) are consumed by tests.ts.
+/* ===== medium-replaceall =====
+
+Implement `ReplaceAll<S, From, To>` which replace the all the substring `From` with `To` in the given string `S`
+
+For example
+
+```ts
+type replaced = ReplaceAll<'t y p e s', ' ', ''> // expected to be 'types'
+```
+*/
+
 export type ReplaceAll<S extends string, From extends string, To extends string> = any

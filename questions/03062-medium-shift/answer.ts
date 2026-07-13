@@ -1,2 +1,12 @@
-// Solve here. Export(s) are consumed by tests.ts.
+/* ===== medium-shift =====
+
+Implement the type version of ```Array.shift```
+
+For example
+
+```typescript
+type Result = Shift<[3, 2, 1]> // [2, 1]
+```
+*/
+
 export type Shift<T> = any

@@ -1,2 +1,13 @@
-// Solve here. Export(s) are consumed by tests.ts.
+/* ===== medium-checkrepeatedchars =====
+
+Implement type ```CheckRepeatedChars<S>``` which will return whether type ```S``` contains duplicated chars? 
+
+For example:
+
+```ts
+type CheckRepeatedChars<'abc'>   // false
+type CheckRepeatedChars<'aba'>   // true
+```
+*/
+
 export type CheckRepeatedChars<T extends string> = any

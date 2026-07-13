@@ -1,2 +1,18 @@
-// Solve here. Export(s) are consumed by tests.ts.
+/* ===== medium-kebabcase =====
+
+Replace the `camelCase` or `PascalCase` string with `kebab-case`.
+
+`FooBarBaz` -> `foo-bar-baz`
+
+For example
+
+```ts
+type FooBarBaz = KebabCase<"FooBarBaz">
+const foobarbaz: FooBarBaz = "foo-bar-baz"
+
+type DoNothing = KebabCase<"do-nothing">
+const doNothing: DoNothing = "do-nothing"
+```
+*/
+
 export type KebabCase<S> = any

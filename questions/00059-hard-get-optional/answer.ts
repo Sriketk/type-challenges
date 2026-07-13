@@ -1,2 +1,12 @@
-// Solve here. Export(s) are consumed by tests.ts.
+/* ===== hard-get-optional =====
+
+Implement the advanced util type `GetOptional<T>`, which remains all the optional fields
+
+For example
+
+```ts
+type I = GetOptional<{ foo: number, bar?: string }> // expected to be { bar?: string }
+```
+*/
+
 export type GetOptional<T> = any

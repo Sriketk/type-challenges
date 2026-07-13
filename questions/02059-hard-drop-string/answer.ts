@@ -1,2 +1,12 @@
-// Solve here. Export(s) are consumed by tests.ts.
+/* ===== hard-drop-string =====
+
+Drop the specified chars from a string.
+
+For example:
+
+```ts
+type Butterfly = DropString<'foobar!', 'fb'> // 'ooar!'
+```
+*/
+
 export type DropString<S, R> = any

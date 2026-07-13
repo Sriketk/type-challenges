@@ -1,2 +1,6 @@
-// Solve here. Export(s) are consumed by tests.ts.
+/* ===== medium-firstuniquecharindex =====
+
+Given a string s, find the first non-repeating character in it and return its index. If it does not exist, return -1. (Inspired by [leetcode 387](https://leetcode.com/problems/first-unique-character-in-a-string/))
+*/
+
 export type FirstUniqueCharIndex<T extends string> = any

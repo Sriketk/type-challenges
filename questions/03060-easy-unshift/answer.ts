@@ -1,2 +1,12 @@
-// Solve here. Export(s) are consumed by tests.ts.
+/* ===== easy-unshift =====
+
+Implement the type version of ```Array.unshift```
+
+For example:
+
+```typescript
+type Result = Unshift<[1, 2], 0> // [0, 1, 2]
+```
+*/
+
 export type Unshift<T, U> = any

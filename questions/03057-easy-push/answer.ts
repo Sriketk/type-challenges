@@ -1,2 +1,12 @@
-// Solve here. Export(s) are consumed by tests.ts.
+/* ===== easy-push =====
+
+Implement the generic version of ```Array.push```
+
+For example:
+
+```typescript
+type Result = Push<[1, 2], '3'> // [1, 2, '3']
+```
+*/
+
 export type Push<T, U> = any
