@@ -11,6 +11,6 @@
     "skipLibCheck": true,
     "noEmit": true
   },
-  "include": ["questions/**/play.ts"],
+  "include": ["questions/**/*.ts", "utils.ts"],
   "exclude": ["node_modules"]
 }
